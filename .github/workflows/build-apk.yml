@@ -34,7 +34,7 @@ jobs:
       - name: Install Android SDK and NDK
         run: sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;29.0.13846066"
 
-      - name: Declare the Bcore Android library plugin version
+      - name: Declare shared Android Gradle plugin versions
         run: git -C msunivirtual apply ../.github/patches/msunivirtual-gradle-plugin-version.patch
 
       - name: Build GitHub debug APK
