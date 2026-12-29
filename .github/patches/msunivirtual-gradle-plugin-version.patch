@@ -20,3 +20,13 @@ diff --git a/app/build.gradle b/app/build.gradle
      id 'org.jetbrains.kotlin.plugin.compose' version '2.3.21'
      id 'org.jetbrains.kotlin.plugin.serialization' version '2.3.21'
      id 'com.google.devtools.ksp' version '2.3.9'
+diff --git a/Bcore/build.gradle b/Bcore/build.gradle
+--- a/Bcore/build.gradle
++++ b/Bcore/build.gradle
+@@ -6,6 +6,2 @@
+     compileSdk rootProject.ext.compileSdkVersion
+-
+-
+-    aidlPackagedList "android/app/IServiceConnection.aidl"
+-    aidlPackagedList "android/accounts/IAccountManagerResponse.aidl"
+     buildFeatures {
